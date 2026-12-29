@@ -1,0 +1,16 @@
+{
+  "name": "thienan-hanh-chinh-nhan-su",
+  "owner": {
+    "name": "Phòng Hành chính Nhân sự"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Phòng Hành chính Nhân sự: 13 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-hanh-chinh-nhan-su",
+      "source": "./",
+      "description": "Skill theo vị trí của Phòng Hành chính Nhân sự: 13 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}
